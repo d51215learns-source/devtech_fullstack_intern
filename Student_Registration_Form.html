@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  
+</head>
+<body>
+  <header>
+    <h1>Welcome to DevTech IT Solution</h1>
+  </header>
+
+
+  <p><h3>Student Registration Form</h3></p>
+  <form>
+    <fieldset>
+      <legend>
+        <lable><h4>Sign Up Details</h4></lable>
+      </legend>
+      <lable for="Fname">Full Name:</lable>
+      <input type="text" id="Fname" name="F_name" placeholder="Enter your Full Name" required><br><br>
+
+      <lable for="percent">Percentage in 10th:</lable>
+      <input type="number" id="percent" name="percentage"><br><br>
+
+      <lable for="percent12">Percentage in 12th:</lable>
+      <input type="number" id="percent12" name="percentage12">
+
+    </fieldset><br><br>
+
+    <fieldset>
+      <legend>
+        <lable for="domain"><h4>Domain Selection</h4></lable>
+      </legend>
+
+      <input type="radio" id="webdev" name="webdev">
+      <lable for="webdev">Web Development</lable><br><br>
+
+      <input type="radio" id="cybersec" name="cybersec" value="cybersec">
+      <lable for="cybersec">Cybersecurity</lable><br><br>
+
+      <input type="radio" id="cloud" name="cloud">
+      <lable for="cloud">Cloud Computing</lable><br><br>
+
+      <input type="radio" id="aiml" name="aiml">
+      <lable for="aiml">AI/ML</lable>
+    </fieldset><br><br>
+
+    <fieldset>
+      <legend>
+        <lable for="upload"><h4>Resume and Certifications</h4></lable>
+      </legend>
+      <lable for="resume">Upload your resume in .pdf, .doc, .dox format</lable><br>
+      <input type="file" id="resume" name="resume"><br><br>
+
+      <lable for="cert">Upload Certificates in .jpg, .jpeg, .pdf format</lable><br>
+      <input type="file" id="cert" name="cert">
+
+
+    </fieldset>
+  </form><br><br>
+
+  <table border="1">
+    <caption><h4>Task Status</h4></caption>
+    <thead>
+      <tr>
+        <td>Tasks</td>
+        <td>Deadline</td>
+        <td>Status</td>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Task1: Registreation form </td>
+        <td><time>Dec 30th 2026</time></td>
+        <td><b>Completed</b></td>
+      </tr>
+      <tr>
+        <td>Task2: Basic Javascript</td>
+        <td><time>Dec 31st 2026</time></td>
+        <td><em>Pending</em></td>
+      </tr>
+    </tbody>
+  </table>
+  
+
+  
+</body>
+</html>
