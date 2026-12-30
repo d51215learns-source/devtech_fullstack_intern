@@ -1,0 +1,71 @@
+
+* {
+  box-sizing: border-box;
+}
+header {
+  background-color: grey;
+  color: black;
+  text-align: center;
+  padding-top:10px;
+  padding-bottom:10px;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: grey;
+  color: black;
+}
+
+nav {
+  text-align: center;
+  background-color: white;
+  border-bottom: 1px solid grey;
+  padding: 5px;
+  margin: 5px;
+}
+
+main {
+  width: 100%;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  margin: 20px ;
+}
+
+fieldset {
+  background-color:azure;
+  border: 1px solid palevioletred;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 40px;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+input[type="file"] {
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+button[type="submit"] {
+  background-color: blue;
+  color: white;
+  border: darkblue;
+  padding-top: 12px;
+  padding-left:20px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #1e40af;
+  color: red;
+}
+
