@@ -1,0 +1,325 @@
+/* Reset default browser spacing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #ebe7de;
+  font-family: 'DM Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  color: #1f1f1c;
+}
+
+/* Main phone container */
+.phone-screen {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100vh;
+  background-color: #fbfaf7;
+  padding: 18px 20px 85px 20px; /* Extra space at bottom for the tabs */
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* 1. Top bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.leaf-logo {
+  font-size: 26px;
+}
+
+.brand-name {
+  font-family: 'Fraunces', serif;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.brand-name span {
+  font-weight: 400;
+}
+
+.brand-tagline {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #6b6861;
+  margin-top: 2px;
+}
+
+.hamburger-btn {
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #1f1f1c;
+}
+
+/* Pop-up menu */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -250px; /* Hidden off-screen */
+  width: 220px;
+  height: 100vh;
+  background-color: #ffffff;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: right 0.3s ease;
+  z-index: 100;
+}
+
+.side-menu.open {
+  right: 0; /* Slides in when clicked */
+}
+
+.side-menu a {
+  text-decoration: none;
+  color: #1f1f1c;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.close-btn {
+  align-self: flex-end;
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: #c85f3b;
+}
+
+/* 2. Main heading */
+.welcome-section {
+  margin-bottom: 20px;
+}
+
+.big-heading {
+  font-size: 40px;
+  line-height: 1.08;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.small-subtitle {
+  font-size: 16px;
+  color: #66635c;
+  line-height: 1.4;
+}
+
+/* 3. Location box */
+.location-box {
+  width: 100%;
+  background-color: #f0f2ee;
+  border: 1px solid #e1e5dd;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.location-icon {
+  font-size: 26px;
+}
+
+.location-text h3 {
+  font-size: 15px;
+  margin-bottom: 3px;
+  color: #1f1f1c;
+}
+
+.location-text p {
+  font-size: 12px;
+  color: #66635c;
+  line-height: 1.35;
+}
+
+.right-arrow {
+  margin-left: auto;
+  font-size: 22px;
+  color: #555;
+}
+
+/* 4. Orange button & link */
+.action-area {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.orange-button {
+  width: 100%;
+  background-color: #c85f3b;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.orange-button:hover {
+  background-color: #b45231;
+}
+
+.owner-link {
+  font-size: 14px;
+  color: #5d6a5c;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 5. Big photo card */
+.photo-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 220px;
+  margin-bottom: 20px;
+}
+
+.thali-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-dark-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent 55%);
+}
+
+.top-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.bottom-left-text {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.short-orange-line {
+  width: 30px;
+  height: 2px;
+  background-color: #e0a36b;
+  margin-top: 6px;
+}
+
+.bottom-right-text {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  text-align: right;
+  line-height: 1.4;
+}
+
+/* 6. Three small features */
+.features-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.feature-item {
+  padding: 8px 6px;
+}
+
+.middle-border {
+  border-left: 1px solid #e6e2da;
+  border-right: 1px solid #e6e2da;
+}
+
+.round-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  margin: 0 auto 8px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.green-circle { background-color: #e8f0e6; }
+.orange-circle { background-color: #f6e7dc; color: #b45231; font-weight: 700; }
+.beige-circle { background-color: #f3ede1; }
+
+.feature-item p {
+  font-size: 12px;
+  color: #3f3d38;
+  line-height: 1.3;
+}
+
+/* 7. Bottom tabs */
+.bottom-tabs {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 420px;
+  background-color: #fbfaf7;
+  border-top: 1px solid #e6e2da;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 10px 0 12px 0;
+}
+
+.tab {
+  text-decoration: none;
+  color: #77746d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  gap: 3px;
+}
+
+.tab-icon {
+  font-size: 18px;
+}
+
+.active-tab {
+  color: #1f1f1c;
+  font-weight: 700;
+}
+
+.active-tab span:last-child {
+  border-bottom: 2px solid #c85f3b;
+  padding-bottom: 2px;
+}
